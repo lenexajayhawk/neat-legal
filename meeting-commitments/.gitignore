@@ -1,0 +1,5 @@
+# Run outputs contain Principal meeting content. They never leave the machine.
+runs/*
+!runs/.gitkeep
+calibration.md
+.env
